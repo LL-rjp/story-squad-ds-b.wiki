@@ -22,7 +22,7 @@ package you need to use this, and it is compatible with Pillow (but not PIL). Su
 (Once you have fixed line spacing issue) Use "offset" variable to randomize how close to the "lined paper" the words are. Offset is currently set to zero.
     - The intuition here is that some people write sentences such that the bottom of the text perfectly brushes up with the line below, others write sentences more vertically centered between the above and below lines, etc.
 
-**Separate from the authenticity of the synthetic images from a straightforward **
+**Separate from the authenticity of the synthetic images from a straightforward**
 'appearance' perspective is the matter of how well the text samples themselves match the writing abilities of 3rd-5th graders. See notebook for discussion of this problem.
 
 ## **Illustrations**
